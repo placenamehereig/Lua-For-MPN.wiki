@@ -1,0 +1,866 @@
+# AddButton
+
+Adds a button to a UI menu.
+
+
+```lua
+function AddButton(name: string, text: string, callback: function)
+```
+
+
+---
+
+# AddList
+
+Adds a list to a UI menu.
+
+
+```lua
+function AddList(name: string, list: string[], callback: function)
+```
+
+
+---
+
+# AddToSquad
+
+Adds a combatant to a squad
+
+
+```lua
+function AddToSquad(combatant: string, squad: string)
+```
+
+
+---
+
+# AddTrigger
+
+Creates a new trigger object in the scene
+
+
+```lua
+function AddTrigger(name: string, position: number[], size: number[], onlyTriggedByPlayer?: boolean, triggerOnce?: boolean)
+```
+
+---
+
+# Angry
+
+
+```lua
+function Angry()
+```
+
+
+---
+
+# Announce
+
+Announces something.
+
+
+```lua
+function Announce(title: string, subtitle: string, type: AnnouncementTypes)
+```
+
+---
+
+# ButtonCallback
+
+
+```lua
+function ButtonCallback()
+  -> boolean
+```
+
+
+---
+
+# Callback
+
+Basic callback function. It is called whenever a certain callback happens (ex. death, weapon)
+
+
+```lua
+function Callback(name: string, parameters: any[])
+```
+
+
+---
+
+# ChangeBloom
+
+Change the bloom settings.
+
+
+```lua
+function ChangeBloom(intensity?: number, threshold?: number, blurIterations?: number, quality?: BloomQuality)
+```
+
+
+---
+
+# ChangeField
+
+Changes a field of an object.
+
+
+```lua
+function ChangeField(objectName: string, field: string, values: any[])
+```
+
+
+---
+
+# CloseUIMenu
+
+Closes a UI menu.
+
+
+```lua
+function CloseUIMenu(name: string)
+```
+
+
+---
+
+# CreateUIMenu
+
+Creates a UI menu.
+
+
+```lua
+function CreateUIMenu(name: string, title: string, subheading?: string, pauseGame?: boolean)
+```
+
+
+---
+
+# DeleteCloudData
+
+Deletes your lua data from the steam cloud
+
+
+```lua
+function DeleteCloudData()
+```
+
+
+---
+
+# Destroy
+
+Destroys an object
+
+
+```lua
+function Destroy(object: string)
+```
+
+
+---
+
+# DisableAI
+
+Disables AI on a combatant.
+
+
+```lua
+function DisableAI(objectName: string)
+```
+
+
+---
+
+# DisableErrors
+
+Disables error messages (ONLY USE WHEN YOU ARE PUBLISHING A MOD AND WHEN YOU ARE SURE THAT IT WORKS PROPERLY)
+
+
+```lua
+function DisableErrors()
+```
+
+
+---
+
+# DropWeapon
+
+Drops a weapon from a combatant at the specified slot and hand.
+
+
+```lua
+function DropWeapon(player: string, slot?: number, hand?: number)
+```
+
+
+---
+
+# Emote
+
+Makes a combatant emote.
+
+
+```lua
+function Emote(combatant: string, emote: Emotes, direction?: number[])
+```
+
+---
+
+# EnableAI
+
+Enables AI on a combatant.
+
+
+```lua
+function EnableAI(objectName: string)
+```
+
+
+---
+
+# EnableErrors
+
+Enables error messages
+
+
+```lua
+function EnableErrors()
+```
+
+---
+
+# GetAlertStatus
+
+Gets the alert status of a combatant.
+
+
+```lua
+function GetAlertStatus(combatant: string)
+  -> AlertStatus
+```
+
+
+---
+
+# GetAllCharacterStatcards
+
+Gets all names of combatants in the game
+
+
+```lua
+function GetAllCharacterStatcards()
+  -> string[]
+```
+
+
+---
+
+# GetAllCombatantsInSquad
+
+Gets all combatants in a squad
+
+
+```lua
+function GetAllCombatantsInSquad(squad: string)
+  -> string[]
+```
+
+
+---
+
+# GetAllEntrances
+
+Gets all entrances in the scene.
+
+
+```lua
+function GetAllEntrances(onlyLocalRoomDoors?: boolean)
+  -> string[]
+```
+
+
+---
+
+# GetAllWeaponStatcards
+
+Gets all names of weapons in the game
+
+
+```lua
+function GetAllWeaponStatcards()
+  -> string[]
+```
+
+
+---
+
+# GetAutomatic
+
+Gets if a weapon is automatic
+
+
+```lua
+function GetAutomatic(weapon: string)
+  -> boolean
+```
+
+
+---
+
+# GetCombatants
+
+Get all combatants in a scene. You can filter by the name of combatant (ex. Sanford), filter can be nil
+
+
+```lua
+function GetCombatants(filter?: string[])
+  -> string[]
+```
+
+
+---
+
+# GetFaction
+
+Gets the faction of a combatant.
+
+
+```lua
+function GetFaction(objectName: string)
+  -> Factions
+```
+
+
+---
+
+# GetField
+
+Gets a field of an object.
+
+
+```lua
+function GetField(objectName: string, field: string, parameters?: any[])
+  -> any
+```
+
+
+---
+
+# GetKey
+
+Check if a key is held.
+
+
+```lua
+function GetKey(keyCode: KeyCode)
+  -> boolean
+```
+
+
+---
+
+# GetKeyDown
+
+Check if a key is pressed.
+
+
+```lua
+function GetKeyDown(keyCode: KeyCode)
+  -> boolean
+```
+
+
+---
+
+# GetKeyUp
+
+Check if a key is released.
+
+
+```lua
+function GetKeyUp(keyCode: KeyCode)
+  -> boolean
+```
+
+
+---
+
+# GetMouseButton
+
+Check if a mouse button is held.
+
+
+```lua
+function GetMouseButton(mouseButton: MouseButtons)
+  -> boolean
+```
+
+
+---
+
+# GetMouseButtonDown
+
+Check if a mouse button is pressed.
+
+
+```lua
+function GetMouseButtonDown(mouseButton: MouseButtons)
+  -> boolean
+```
+
+
+---
+
+# GetMouseButtonUp
+
+Check if a mouse button is released.
+
+
+```lua
+function GetMouseButtonUp(mouseButton: MouseButtons)
+  -> boolean
+```
+
+
+---
+
+# GetROF
+
+Gets the rate of fire of a weapon.
+
+
+```lua
+function GetROF(weapon: string)
+  -> number
+```
+
+
+---
+
+# GetReticlePosition
+
+Gets the position of the cursor (aiming reticle) in world space.
+
+
+```lua
+function GetReticlePosition()
+  -> number[]
+```
+
+
+---
+
+# IsNarratingLine
+
+Check if a line is being narrated.
+
+
+```lua
+function IsNarratingLine()
+  -> boolean
+```
+
+
+---
+
+# KillAudioSources
+
+Destroys all audio sources.
+
+
+```lua
+function KillAudioSources()
+```
+
+
+---
+
+# KillCombatant
+
+Kills a combatant.
+
+
+```lua
+function KillCombatant(combatant: string)
+```
+
+---
+
+# ListButtonCallback
+
+
+```lua
+function ListButtonCallback(target: any, toggle: any)
+```
+
+
+---
+
+# LoadCustomCloudData
+
+Loads data from the steam cloud
+
+
+```lua
+function LoadCustomCloudData()
+  -> any[]
+```
+
+---
+
+# MoveCombatant
+
+Moves a combatant to a position.
+
+
+```lua
+function MoveCombatant(objectName: string, position: number[])
+```
+
+
+---
+
+# NarrateLine
+
+Narrates a line using narration UI.
+
+
+```lua
+function NarrateLine(combatantName: string, line: string)
+```
+
+
+---
+
+# Notice
+
+Display a message in the notify UI.
+
+
+```lua
+function Notice(message: string)
+```
+
+
+---
+
+# OnSceneLoaded
+
+Called when a scene is loaded.
+
+
+```lua
+function OnSceneLoaded(name: any)
+```
+
+
+```lua
+function OnSceneLoaded(name: string)
+```
+
+
+---
+
+# OnUpdate
+
+Runs every frame.
+
+
+```lua
+function OnUpdate()
+```
+
+
+```lua
+function OnUpdate()
+```
+
+
+---
+
+# PlayMusic
+
+Plays a music file (loops).
+
+
+```lua
+function PlayMusic(filename: string, volume?: number)
+```
+
+
+---
+
+# PlayMusicFMOD
+
+Plays music from an FMOD bank
+
+
+```lua
+function PlayMusicFMOD(event: string, volume?: number)
+```
+
+
+---
+
+# PlaySound
+
+Plays a sound (does not loop).
+
+
+```lua
+function PlaySound(fileName: string, volume?: number)
+```
+
+
+---
+
+# Reload
+
+Forces a combatant to reload their weapon.
+
+
+```lua
+function Reload(combatant: string)
+```
+
+
+---
+
+# RemoveFromSquad
+
+Removes a combatant from a squad
+
+
+```lua
+function RemoveFromSquad(combatant: string)
+```
+
+
+---
+
+# RunAfter
+
+Runs a function after a certain amount of time.
+
+
+```lua
+function RunAfter(time: number, callback: function, parameters?: any[])
+```
+
+
+---
+
+# SaveCustomCloudData
+
+Saves data to the steam cloud
+
+
+```lua
+function SaveCustomCloudData(data: any[])
+```
+
+
+---
+
+# SaveGame
+
+Forces the game to save
+
+
+```lua
+function SaveGame()
+```
+
+
+---
+
+# SetAlertStatus
+
+Sets the alert status of a combatant.
+
+
+```lua
+function SetAlertStatus(combatant: string, status: AlertStatus)
+```
+
+
+---
+
+# SetAutomatic
+
+Sets if a weapon is automatic
+
+
+```lua
+function SetAutomatic(weapon: string, automatic: boolean)
+```
+
+
+---
+
+# SetEntranceLock
+
+Locks or unlocks an entrance.
+
+
+```lua
+function SetEntranceLock(entrance: string, state: boolean)
+```
+
+
+---
+
+# SetEntranceOpenState
+
+Opens or closes an entrance.
+
+
+```lua
+function SetEntranceOpenState(entrance: string, state: boolean)
+```
+
+
+---
+
+# SetFaction
+
+Sets the faction of a combatant.
+
+
+```lua
+function SetFaction(objectName: string, faction: Factions)
+```
+
+
+---
+
+# SetPrimaryColorTints
+
+Sets the primary color tints of a combatant (this resets the player global, so make sure that if you run any player code right after this run it with a delay of 0.01)
+
+
+```lua
+function SetPrimaryColorTints(combatant: string, tints: number[][])
+```
+
+
+---
+
+# SetROF
+
+Sets the rate of fire of a weapon.
+
+
+```lua
+function SetROF(weapon: string, rof: number)
+```
+
+
+---
+
+# SetSecondaryColorTints
+
+Sets the secondary color tints of a combatant (this resets the player global, so make sure that if you run any player code right after this run it with a delay of 0.01)
+
+
+```lua
+function SetSecondaryColorTints(combatant: string, tints: number[][])
+```
+
+
+---
+
+# SetTimeScale
+
+Changes the rate at which time passes.
+
+
+```lua
+function SetTimeScale(scale: number)
+```
+
+
+---
+
+# SpawnCombatant
+
+Spawns a combatant at a position, and returns its name and squad name.
+
+
+```lua
+function SpawnCombatant(combatant: string, position: number[], faction: Factions)
+  -> string[]
+```
+
+
+---
+
+# SpawnCombatantAtEntrance
+
+Spawns a combatant at a random entrance of the scene, and returns its name and squad name.
+
+
+```lua
+function SpawnCombatantAtEntrance(combatant: string, faction: Factions)
+  -> string[]
+```
+
+
+---
+
+# SpawnMadObj
+
+Spawns a Mad Object with a name, position, rotation, and scale.
+
+
+```lua
+function SpawnMadObj(name: string, madObjName: string, position: number[], rotation?: number[], scale?: number[])
+```
+
+
+---
+
+# SpawnWeapon
+
+Spawns a weapon at a position.
+
+
+```lua
+function SpawnWeapon(weapon: string, position: number[])
+```
+
+
+---
+
+# StopAllRunAfters
+
+Stops all RunAfter functions
+
+
+```lua
+function StopAllRunAfters()
+```
+
+
+---
+
+# Test
+
+
+```lua
+function Test(test: any)
+```
+
+
+---
+
+# ToggleToggleable
+
+Toggles a toggleable object
+
+
+```lua
+function ToggleToggleable(toggleable: string, toggle: boolean)
+```
