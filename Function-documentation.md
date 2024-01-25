@@ -45,16 +45,6 @@ function AddTrigger(name: string, position: number[], size: number[], onlyTrigge
 
 ---
 
-# Angry
-
-
-```lua
-function Angry()
-```
-
-
----
-
 # Announce
 
 Announces something.
@@ -63,17 +53,6 @@ Announces something.
 ```lua
 function Announce(title: string, subtitle: string, type: AnnouncementTypes)
 ```
-
----
-
-# ButtonCallback
-
-
-```lua
-function ButtonCallback()
-  -> boolean
-```
-
 
 ---
 
@@ -488,16 +467,6 @@ function KillCombatant(combatant: string)
 
 ---
 
-# ListButtonCallback
-
-
-```lua
-function ListButtonCallback(target: any, toggle: any)
-```
-
-
----
-
 # LoadCustomCloudData
 
 Loads data from the steam cloud
@@ -555,12 +524,6 @@ Called when a scene is loaded.
 function OnSceneLoaded(name: any)
 ```
 
-
-```lua
-function OnSceneLoaded(name: string)
-```
-
-
 ---
 
 # OnUpdate
@@ -571,12 +534,6 @@ Runs every frame.
 ```lua
 function OnUpdate()
 ```
-
-
-```lua
-function OnUpdate()
-```
-
 
 ---
 
@@ -842,17 +799,6 @@ Stops all RunAfter functions
 ```lua
 function StopAllRunAfters()
 ```
-
-
----
-
-# Test
-
-
-```lua
-function Test(test: any)
-```
-
 
 ---
 
