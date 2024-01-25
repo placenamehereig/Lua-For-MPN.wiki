@@ -1,0 +1,111 @@
+# Fields
+Fields are values you can change or get using the `GetField()` and `ChangeField()` functions. Here is a list of every single property.
+
+## Position
+The position of an object
+
+Type: number[] (length is 3 to represent x, y, and z)
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
+## Rotation
+The rotation of an object
+
+Type: number[] (length is 3 to represent x, y, and z)
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
+## Scale
+The scale of an object
+
+Type: number[] (length is 3 to represent x, y, and z)
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
+## Layer
+The layer the object is on.
+
+Type: string
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
+Useful values
+* Default (nothing)
+* Obstacle (Used for pathfinding)
+* Terrian (Defines a piece of terrian)
+
+## UsesGravity
+Should the object use gravity
+
+Type: bool
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
+## Corpus
+The health of a combatant
+
+Type: number
+
+Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
+
+## KillTarget
+The name of the target that the combatant should kill
+
+Type: string
+
+Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field. May not work in certain cases
+
+## Weapon
+The current weapon a combatant is holding.
+
+Type: string
+
+Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
+
+Extra parameters for `ChangeField()` (not optional):
+int hand (left or right hand, 0/1)
+int slot (left or right slot, 0/1)
+
+## Combatant
+The current character the combatant is
+
+Type: string
+
+Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
+
+## Attribute
+A combatant's attribute
+
+Type: string (name), number (value)
+
+Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
+
+Extra parameters for `ChangeField()`
+float value (the value of the attribute)
+
+Ex. `ChangeField(player, "attribute", {"MoveSpeed", 5}))`
+Ex 2. `Notice(tostring(GetField(player, "attribute, {"MoveSpeed"})))`
+
+## MaxCorpus
+The maximum amount of corpus the combatant can have
+
+Type: number
+
+Usability: Can only be used in `GetField()`. Combatant only field.
+
+## MaxSpeed
+The speed cap of a combatant
+
+Type: number
+
+Usability: Can only be used in `GetField()`. Combatant only field.
+
+## Acceleration
+How fast a combatant accelerates
+
+Type: number
+
+Usability: Can only be used in `GetField()`. Combatant only field.
+
+## Deacceleration
+How fast a combatant deaccelerates
