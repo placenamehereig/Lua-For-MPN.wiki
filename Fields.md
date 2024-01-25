@@ -109,3 +109,14 @@ Usability: Can only be used in `GetField()`. Combatant only field.
 
 ## Deacceleration
 How fast a combatant deaccelerates
+
+Type: number
+
+Usability: Can only be used in `GetField()`. Combatant only field.
+
+## Squad
+The current squad the combatant is in
+
+Type: string
+
+Usability: Can only be used in `GetField()`. Combatant only field.
