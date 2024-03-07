@@ -14,7 +14,8 @@ List of prominent features:
 * Squad combatant control
 * Audio support w/ FMOD
 * Audio support w/o FMOD
-* And many, many global functions for you to use.
+* Unity UI system support
+* And many, many more features for you to use.
 
 # Setup
 Get the DLL files from the releases section. Then drag and drop them into (M:PN's directory)/Madness Project Nexus_Data/Managed folder.
