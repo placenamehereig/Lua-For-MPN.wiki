@@ -217,3 +217,18 @@ These are fields that work on all objects that contain some sort of text
 
 ### Image fields:
 There is only one field that only works on images: this is the image field. It is the name of your image inside of your assetbundle. It is a string.
+
+## Parenting Objects
+While the `SetParent()` and `GetParent()` functions work on non-UI objects, they are most useful for working with UI. They allow you to parent UI objects together and have their bounds changed depending on what they are parented to.
+
+### Set Parent
+To use the `SetParent` function, just put the name of the parent, and what object you want its child to be.
+
+Example: `SetParent("test2", "test")`
+
+In this case, test2 is the child, and test is the parent.
+
+### Get Parent
+To use the `GetParent()` function, just put in the name of the object you want to find the parent of. It should return a string with the parent's name.
+
+Example: `local parentName = GetParent("test2")`
