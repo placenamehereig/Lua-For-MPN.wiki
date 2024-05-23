@@ -1,0 +1,10 @@
+# Nem Support
+**NEM 2 IS NOT RELEASED YET, THIS IS JUST DOCUMENTATION SO I DON'T HAVE TO WRITE IT 1 DAY BEFORE IT COMES OUT!!!!**
+## Introduction
+You can add Lua scripts to your NEM maps if you choose. If you don't know how to make NEM maps, I would learn that first. It supports most of Lua for M:PN's features, and allows you to run lua scripts on objects. There is also support for lua triggers that can run code when the player moves over them.
+
+## Using Lua within NEM
+In your NEM Unity project, add a c# script called "LUAScript". This is the script that you can attach to objects that allows you to reference lua scripts. Open the script inside of your code editor and add 3 public strings called "scriptPath", "scriptRaw", and "modName". From there, drag and drop it onto the object you want to have a lua script. We are almost done. Fill in the values in the inspector accordingly. "scriptPath" is a path corresponding to a script in your mods folder. "scriptRaw" is where you can write inline script code that will be executed (not recommended but still there if you need it). "modName" is just the mod your script is apart of.
+
+### Triggers
+Triggers are scripts that allow you to trigger a piece of code when the player walks over it. They work the same as triggers added by the "AddTrigger" function. In your NEM Unity project, create a c# script called "Trigger". Open it within your code editor and add 2 public bools called "hasToBePlayer" and "once". After that, you can drag the script onto any object that contains a box collider (with trigger enabled) and it will work. Make sure you name the object something easy to remember, as you will have to reference this name in your callback function. If you don't know how callbacks work, refer to [here](https://github.com/Twingamerdudes/Lua-For-MPN/wiki/Callback-Documentation). The two variables are options that you can toggle to change how the trigger works. The "once" variable controls whether or not the trigger can only be activated once, and the "hasToBePlayer" controls whether the trigger can only activate if the player crosses it.
