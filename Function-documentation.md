@@ -10,6 +10,39 @@ function AddButton(name: string, text: string, callback: function)
 
 ---
 
+# AddCustomButton
+
+Adds a button to a Unity UI canvas
+
+
+```lua
+function AddCustomButton(name: string, text: string, callback: function, fontName?: string, spriteName?: string, color?:table[])
+```
+
+---
+
+# AddCustomImage
+
+Creates a custom image object on the Unity UI
+
+
+```lua
+function AddCustomImage(name: string, textureName: string, position: number[], color?: number[])
+```
+
+---
+
+# AddCustomText
+
+Creates text on the Unity UI
+
+
+```lua
+function AddCustomText(name: string, text: string, position: number[], color?: number[], fontSize?: number, fontName?: string)
+```
+
+---
+
 # AddList
 
 Adds a list to a UI menu.
@@ -80,6 +113,17 @@ function ChangeBloom(intensity?: number, threshold?: number, blurIterations?: nu
 
 ---
 
+# ChangeCustomUIField
+
+Changes a field of a Unity UI object
+
+
+```lua
+function ChangeCustomUIField(name: string, field: string, values: any[])
+```
+
+---
+
 # ChangeField
 
 Changes a field of an object.
@@ -99,6 +143,42 @@ Closes a UI menu.
 
 ```lua
 function CloseUIMenu(name: string)
+```
+
+
+---
+
+# CreateDirectory
+
+Creates a directory at a path
+
+
+```lua
+function CreateDirectory(name: string, path: string)
+```
+
+
+---
+
+# CreateEmpty
+
+Creates an empty game object
+
+
+```lua
+function CreateEmpty(name: string, position: number[])
+```
+
+
+---
+
+# CreateFile
+
+Creates a file at a path
+
+
+```lua
+function CreateFile(name: string, path: string)
 ```
 
 
@@ -164,6 +244,19 @@ function DisableErrors()
 
 ---
 
+# DirectoryExists
+
+Checks if a directory exists at a path
+
+
+```lua
+function DirectoryExists(path: string)
+  -> boolean
+```
+
+
+---
+
 # DropWeapon
 
 Drops a weapon from a combatant at the specified slot and hand.
@@ -206,6 +299,30 @@ Enables error messages
 
 ```lua
 function EnableErrors()
+```
+
+---
+
+# Exists
+
+Checks if an object exists
+
+
+```lua
+function Exists(name: string) 
+  -> boolean
+```
+
+---
+
+# FileExists
+
+Checks if a file exists at a path
+
+
+```lua
+function FileExists(path: string)
+  -> boolean
 ```
 
 ---
@@ -256,6 +373,19 @@ Gets all entrances in the scene.
 
 ```lua
 function GetAllEntrances(onlyLocalRoomDoors?: boolean)
+  -> string[]
+```
+
+
+---
+
+# GetAllFilesFromDirectory
+
+Gets all file paths in a directory
+
+
+```lua
+function GetAllFilesFromDirectory(directory: string)
   -> string[]
 ```
 
@@ -431,6 +561,44 @@ function GetReticlePosition()
 
 ---
 
+# GetParent
+
+Gets the parent of an object
+
+
+```lua
+function GetParent(name: string)
+  -> string
+```
+
+
+---
+
+
+# GetPrimaryColorTints
+
+Gets the primary tints of a statcard
+
+
+```lua
+function GetPrimaryColorTints(combatant: string) 
+  -> number[][]
+```
+
+---
+
+# GetSecondaryColorTints
+
+Gets the secondary tints of a statcard
+
+
+```lua
+function GetSecondaryColorTints(combatant: string) 
+  -> number[][]
+```
+
+---
+
 # IsNarratingLine
 
 Check if a line is being narrated.
@@ -475,6 +643,17 @@ Loads data from the steam cloud
 ```lua
 function LoadCustomCloudData()
   -> any[]
+```
+
+---
+
+# LoadWAV
+
+Loads a WAV file into the internal AudioClips list from a path dynamically
+
+
+```lua
+function LoadWAV(fileName: string)
 ```
 
 ---
@@ -537,6 +716,18 @@ function OnUpdate()
 
 ---
 
+# PlayAnimAsEmote
+
+Plays an animation clip as an emote
+
+
+```lua
+function PlayAnimAsEmote(combatant: string, animName: string)
+```
+
+
+---
+
 # PlayMusic
 
 Plays a music file (loops).
@@ -568,6 +759,19 @@ Plays a sound (does not loop).
 
 ```lua
 function PlaySound(fileName: string, volume?: number)
+```
+
+
+---
+
+# ReadFile
+
+Reads a file at a path and returns the contents of it
+
+
+```lua
+function ReadFile(path: string)
+  -> string
 ```
 
 
@@ -693,6 +897,18 @@ function SetFaction(objectName: string, faction: Factions)
 
 ---
 
+# SetParent
+
+Sets the parent of an object
+
+
+```lua
+function SetParent(name: string, parentName: string)
+```
+
+
+---
+
 # SetPrimaryColorTints
 
 Sets the primary color tints of a combatant (this resets the player global, so make sure that if you run any player code right after this run it with a delay of 0.01)
@@ -779,6 +995,18 @@ function SpawnMadObj(name: string, madObjName: string, position: number[], rotat
 
 ---
 
+# SpawnParticle
+
+Spawns a particle effect at a position
+
+
+```lua
+function SpawnParticle(name: string, position: number[])
+```
+
+
+---
+
 # SpawnWeapon
 
 Spawns a weapon at a position.
@@ -810,3 +1038,27 @@ Toggles a toggleable object
 ```lua
 function ToggleToggleable(toggleable: string, toggle: boolean)
 ```
+
+---
+
+# UnloadAllAudio
+
+Removes all audio from the internal AudioClips list
+
+
+```lua
+function UnloadAllAudio()
+```
+
+---
+
+# WriteToFile
+
+Writes to a file at a path
+
+
+```lua
+function WriteToFile(path: string, text: string)
+```
+
+---
