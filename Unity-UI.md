@@ -97,7 +97,7 @@ List of states a button can be in (in order of colors list):
 ## Custom Images
 You can also display images within the custom UI. I can only imagine what _amazing_ stuff you will make with this...
 
-You can use the function `AddCustomImage` to add images to your UI. This is the simplest function out of everything else, only taking 4 parameters. 3 of which are required.
+You can use the function `AddCustomImage` to add images to your UI. This is the simplest function out of everything else, only taking 4 parameters. 3 of which are required. Do keep in mind, that you need the image in your asset bundle, not as a .png outside of it.
 
 Here are the required functions in order:
 * Name (what will you reference the button by): string
