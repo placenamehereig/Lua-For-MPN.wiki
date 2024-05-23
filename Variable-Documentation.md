@@ -22,3 +22,11 @@ Type: number
 ```lua
 Notice(tostring(timeScale))
 ```
+
+# persistentDataPath
+The persistent data path
+Type: string
+
+```lua
+Notice(persistentDataPath)
+```
