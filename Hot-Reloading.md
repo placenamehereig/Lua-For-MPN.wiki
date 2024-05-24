@@ -1,0 +1,1 @@
+Hot Reloading is useful for re-running scripts at runtime as you change them. Once you change your script, press ` to reload it instantly. That's it, it's that easy.
