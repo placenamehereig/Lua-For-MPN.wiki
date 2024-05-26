@@ -691,29 +691,6 @@ Display a message in the notify UI.
 function Notice(message: string)
 ```
 
-
----
-
-# OnSceneLoaded
-
-Called when a scene is loaded.
-
-
-```lua
-function OnSceneLoaded(name: any)
-```
-
----
-
-# OnUpdate
-
-Runs every frame.
-
-
-```lua
-function OnUpdate()
-```
-
 ---
 
 # PlayAnimAsEmote
