@@ -1,7 +1,34 @@
 # Callbacks
 Callbacks are certain pieces of code that get called when an event happens. We have some types of callbacks in Lua for M:PN. 
 
-All callbacks are handled within the Callback function. Here's what that function should look like.
+## Scene Loaded
+This is a special type of callback that is triggered when a new scene is loaded.
+
+Example:
+```lua
+function OnSceneLoaded(sceneName)
+   Notice(sceneName)
+end
+```
+This will display the scene name when it loads on the notice tab (doesn't work on the main menu)
+
+## On Update
+This is another special callback that triggers every frame. This is where most of your logic will be.
+
+Example:
+```lua
+function OnUpdate(deltaTime)
+  if player ~= nil then
+    if GetKeyDown(KeyCode.Semicolon) then
+         KillCombatant(player)
+      end
+   end
+end
+```
+This code will kill the player when they press the Semicolon key
+
+## Event callbacks
+All event callbacks are handled within the Callback function. Here's what that function should look like.
 ```lua
 function Callback(type : string, arguments : any[])
 
