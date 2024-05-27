@@ -136,6 +136,18 @@ function ChangeField(objectName: string, field: string, values: any[])
 
 ---
 
+# ChangeScene
+
+Changes the current scene
+
+
+```lua
+function ChangeScene(sceneIndex: number)
+```
+
+
+---
+
 # CloseUIMenu
 
 Closes a UI menu.
@@ -532,6 +544,41 @@ function GetMouseButtonUp(mouseButton: MouseButtons)
   -> boolean
 ```
 
+---
+
+# GetRandomCharacter
+
+Gets a random character's name from the game
+
+
+```lua
+function GetRandomCharacter()
+  -> string
+```
+
+---
+
+# GetRandomWeapon
+
+Gets a random weapon's name from the game
+
+
+```lua
+function GetRandomWeapon()
+  -> string
+```
+
+---
+
+# GetRandomWeaponCategory
+
+Gets a random weapon category from the game
+
+
+```lua
+function GetRandomWeaponCategory()
+  -> WeaponCategories
+```
 
 ---
 
@@ -599,9 +646,34 @@ function GetSecondaryColorTints(combatant: string)
 
 ---
 
+# GetSquadLeader
+
+Gets a squad's leader
+
+
+```lua
+function GetSquadLeader(squad: string) 
+  -> string
+```
+
+---
+
+# IsDead
+
+Checks if a combatant is dead
+
+
+```lua
+function IsDead(combatant: string)
+  -> boolean
+```
+
+
+---
+
 # IsNarratingLine
 
-Check if a line is being narrated.
+Checks if a line is being narrated.
 
 
 ```lua
@@ -657,6 +729,18 @@ function LoadWAV(fileName: string)
 ```
 
 ---
+
+# MakeLeader
+
+Makes a combatant the leader of the squad it's in.
+
+
+```lua
+function MakeLeader(combatant: string)
+```
+
+---
+
 
 # MoveCombatant
 
@@ -888,7 +972,7 @@ function SetParent(name: string, parentName: string)
 
 # SetPrimaryColorTints
 
-Sets the primary color tints of a combatant (this resets the player global, so make sure that if you run any player code right after this run it with a delay of 0.01)
+Sets the primary color tints of a combatant (this resets the player global, so make sure that if you run any player code right after this, run it with a delay of 0.01)
 
 
 ```lua
