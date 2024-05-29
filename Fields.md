@@ -66,6 +66,9 @@ Extra parameters for `ChangeField()` (not optional):
 int hand (left or right hand, 0/1)
 int slot (left or right slot, 0/1)
 
+Extra parameter for `GetField` (optional):
+int hand (left or right hand, 0/1)
+
 ## Combatant
 The current character the combatant is
 
