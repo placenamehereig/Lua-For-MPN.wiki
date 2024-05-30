@@ -7,13 +7,6 @@ Type: string
 ```lua
 KillCombatant(player)
 ```
-# deltaTime
-The time since the last frame
-Type: number
-
-```lua
-Notice(tostring(deltaTime))
-```
 
 # timeScale
 The current rate at which time in-game passes
