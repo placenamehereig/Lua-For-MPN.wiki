@@ -469,6 +469,19 @@ function GetField(objectName: string, field: string, parameters?: any[])
 
 ---
 
+# GetImprints
+
+Gets the save file's total number of imprints
+
+
+```lua
+function GetImprints()
+  -> number
+```
+
+
+---
+
 # GetKey
 
 Check if a key is held.
