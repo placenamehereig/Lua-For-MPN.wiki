@@ -123,3 +123,10 @@ The current squad the combatant is in
 Type: string
 
 Usability: Can only be used in `GetField()`. Combatant only field.
+
+## Origins
+All of the origins the combatant is a part of
+
+Type: string[]
+
+Usability: Can only be used in `GetField()`. Combatant only field.
