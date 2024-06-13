@@ -10,6 +10,16 @@ function AddButton(name: string, text: string, callback: function)
 
 ---
 
+# AddComponent
+
+Adds a component to a game object.
+
+```lua
+function AddComponent(objName: string, componentName: string)
+```
+
+---
+
 # AddCustomButton
 
 Adds a button to a Unity UI canvas
@@ -276,6 +286,18 @@ Drops a weapon from a combatant at the specified slot and hand.
 
 ```lua
 function DropWeapon(player: string, slot?: number, hand?: number)
+```
+
+
+---
+
+# EditFieldInComponent
+
+Edits a field in a component
+
+
+```lua
+function EditFieldInComponent(objectName: string, componentName: string, field: string, value: any) end
 ```
 
 
@@ -858,6 +880,18 @@ Forces a combatant to reload their weapon.
 
 ```lua
 function Reload(combatant: string)
+```
+
+
+---
+
+# RemoveComponent
+
+Remove a component from a game object
+
+
+```lua
+function RemoveComponent(objName: string, componentName: string)
 ```
 
 
