@@ -583,13 +583,13 @@ function GetRandomWeapon()
 
 ---
 
-# GetRandomWeaponCategory
+# GetWeaponCategory
 
-Gets a random weapon category from the game
+Returns a weapons category
 
 
 ```lua
-function GetRandomWeaponCategory()
+function GetWeaponCategory(weapon: string)
   -> WeaponCategories
 ```
 
