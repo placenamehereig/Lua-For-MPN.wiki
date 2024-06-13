@@ -218,6 +218,19 @@ function CreateUIMenu(name: string, title: string, subheading?: string, pauseGam
 
 ---
 
+# CustomCloudDataExists
+
+Returns if the mod has saved any data to the cloud
+
+
+```lua
+function CustomCloudDataExists()
+  -> boolean
+```
+
+
+---
+
 # DeleteCloudData
 
 Deletes your lua data from the steam cloud
