@@ -1078,6 +1078,19 @@ function SetTimeScale(scale: number)
 
 ---
 
+# SortObjectDistance
+
+Sorts a list of objects by distance to a certain object.
+
+
+```lua
+function SortObjectDistance(objectCompare: string, otherObjects: string[])
+  -> string[]
+```
+
+
+---
+
 # SpawnCombatant
 
 Spawns a combatant at a position, and returns its name and squad name.
@@ -1098,6 +1111,19 @@ Spawns a combatant at a random entrance of the scene, and returns its name and s
 
 ```lua
 function SpawnCombatantAtEntrance(combatant: string, faction: Factions)
+  -> string[]
+```
+
+
+---
+
+# SpawnCombatantAtEntrance (Entrance override)
+
+Spawns a combatant at a random entrance of the scene, and returns its name and squad name. (You can use the entrance argument to specify which entrance).
+
+
+```lua
+function SpawnCombatantAtEntrance(combatant: string, entrance: string, faction: Factions)
   -> string[]
 ```
 
