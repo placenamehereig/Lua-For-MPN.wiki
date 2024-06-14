@@ -2,7 +2,7 @@
 VecMath is a class that you can use to do basic Vector math. That's it, not too interesting.
 
 ## Add
-Adds two vectors together
+Adds two vectors together.
 
 ```lua
 function VecMath.Add(a: number[], b: number[])
@@ -12,7 +12,7 @@ function VecMath.Add(a: number[], b: number[])
 ---
 
 ## Sub
-Subtracts two vectors
+Subtracts two vectors.
 
 ```lua
 function VecMath.Sub(a: number[], b: number[])
@@ -22,7 +22,7 @@ function VecMath.Sub(a: number[], b: number[])
 ---
 
 ## Mul (vector * vector)
-Multiplies two vectors together
+Multiplies two vectors together.
 
 ```lua
 function VecMath.Mul(a: number[], b: number[])
@@ -32,7 +32,7 @@ function VecMath.Mul(a: number[], b: number[])
 ---
 
 ## Mul (scalar)
-Multiplies a vector by a scalar
+Multiplies a vector by a scalar.
 
 ```lua
 function VecMath.Mul(a: number[], b: number)
@@ -42,7 +42,7 @@ function VecMath.Mul(a: number[], b: number)
 ---
 
 ## Div
-Divides two vectors
+Divides two vectors.
 
 ```lua
 function VecMath.Div(a: number[], b: number[])
@@ -52,7 +52,7 @@ function VecMath.Div(a: number[], b: number[])
 ---
 
 ## Normalize
-Normalizes a vector
+Normalizes a vector.
 
 ```lua
 function VecMath.Normalize(a: number[])
@@ -62,7 +62,7 @@ function VecMath.Normalize(a: number[])
 ---
 
 ## Dot
-Calculates the dot product of two vectors
+Calculates the dot product of two vectors.
 
 ```lua
 function VecMath.Dot(a: number[], b: number[])
@@ -74,7 +74,7 @@ function VecMath.Dot(a: number[], b: number[])
 ## left, right, up, down, forward, backward, negativeInfinity, positiveInfinity, and zero
 All of these variables are equivalent forms to their Unity vector counterparts with the only difference being that they are number[] instead of Vector3.
 
-More information [here](https://docs.unity3d.com/ScriptReference/Vector3.html) (look at static fields, ignore everything else)
+More information [here](https://docs.unity3d.com/ScriptReference/Vector3.html) (look at static fields, ignore everything else).
 
 ```lua
 local borningAhhVectorMath = VecMath.Mul({-1, 0, 1}, VecMath.right})
