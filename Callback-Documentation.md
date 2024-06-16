@@ -1,6 +1,16 @@
 # Callbacks
 Callbacks are certain pieces of code that get called when an event happens. We have some types of callbacks in Lua for M:PN. 
 
+## On Create
+This is a special callback that triggers right when the script is loaded and created.
+
+```lua
+local myVar
+function OnCreate()
+   myVar = 69
+end
+```
+
 ## Scene Loaded
 This is a special type of callback that is triggered when a new scene is loaded.
 
@@ -13,7 +23,7 @@ end
 This will display the scene name when it loads on the notice tab (doesn't work on the main menu)
 
 ## On Update
-This is another special callback that triggers every frame. This is where most of your logic will be.
+This is a special callback that triggers every frame. This is where most of your logic will be.
 
 Example:
 ```lua
