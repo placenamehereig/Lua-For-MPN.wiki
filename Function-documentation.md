@@ -1106,24 +1106,11 @@ function SpawnCombatant(combatant: string, position: number[], faction: Factions
 
 # SpawnCombatantAtEntrance
 
-Spawns a combatant at a random entrance of the scene, and returns its name and squad name.
+Spawns a combatant at a random entrance (or a specified one), and returns its name and squad name.
 
 
 ```lua
-function SpawnCombatantAtEntrance(combatant: string, faction: Factions)
-  -> string[]
-```
-
-
----
-
-# SpawnCombatantAtEntrance (Entrance override)
-
-Spawns a combatant at a random entrance of the scene, and returns its name and squad name. (You can use the entrance argument to specify which entrance).
-
-
-```lua
-function SpawnCombatantAtEntrance(combatant: string, entrance: string, faction: Factions)
+function SpawnCombatantAtEntrance(combatant: string, faction: Factions, entrance: string)
   -> string[]
 ```
 
