@@ -1097,7 +1097,7 @@ Spawns a combatant at a position, and returns its name and squad name.
 
 
 ```lua
-function SpawnCombatant(combatant: string, position: number[], faction: Factions)
+function SpawnCombatant(combatant: string, position: number[], faction?: Factions)
   -> string[]
 ```
 
@@ -1110,7 +1110,7 @@ Spawns a combatant at a random entrance (or a specified one), and returns its na
 
 
 ```lua
-function SpawnCombatantAtEntrance(combatant: string, faction: Factions, entrance: string)
+function SpawnCombatantAtEntrance(combatant: string, faction?: Factions, entrance?: string)
   -> string[]
 ```
 
