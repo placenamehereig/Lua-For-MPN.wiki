@@ -35,6 +35,7 @@ Notice(this)
 
 # position
 **CAN ONLY BE USED ON LUA SCRIPTS THAT ARE COMPONENTS (attached to a madobj)**
+
 The position of the object the script is attached to
 Type: number[] (length of 3 corresponding to a Vector3)
 
@@ -46,6 +47,7 @@ end
 
 # rotation
 **CAN ONLY BE USED ON LUA SCRIPTS THAT ARE COMPONENTS (attached to a madobj)**
+
 The rotation of the object the script is attached to
 Type: number[] (length of 3 corresponding to a Vector3)
 
@@ -57,6 +59,7 @@ end
 
 # scale
 **CAN ONLY BE USED ON LUA SCRIPTS THAT ARE COMPONENTS (attached to a madobj)**
+
 The size of the object the script is attached to
 Type: number[] (length of 3 corresponding to a Vector3)
 
