@@ -7,7 +7,6 @@ Adds a button to a UI menu.
 function AddButton(name: string, text: string, callback: function)
 ```
 
-
 ---
 
 # AddComponent
@@ -42,13 +41,14 @@ function AddCustomImage(name: string, textureName: string, position: number[], c
 
 ---
 
-# AddCustomText
+# AddCutscene
 
-Creates text on the Unity UI
+Adds a cutscene to the scene
 
 
 ```lua
-function AddCustomText(name: string, text: string, position: number[], color?: number[], fontSize?: number, fontName?: string)
+function AddCutscene(name: string, actorSerials: string[], dialogAsNarration?: boolean, unskippable?: boolean)
+  -> Cutscene
 ```
 
 ---
@@ -62,6 +62,16 @@ Adds a list to a UI menu.
 function AddList(name: string, list: string[], callback: function)
 ```
 
+---
+
+# AddSelectedObjectToMMButton
+
+Adds a selected object to a main menu button (selected objects are objects that appear when the button is pressed)
+
+
+```lua
+function AddSelectedObjectToMMButton(mainMenuButton: string, object: string)
+```
 
 ---
 
@@ -134,6 +144,17 @@ function ChangeCustomUIField(name: string, field: string, values: any[])
 
 ---
 
+# ChangeUIField
+
+Change a field on a non-custom UI object
+
+
+```lua
+function ChangeUIField(name: string, field: string, values: any[])
+```
+
+---
+
 # ChangeField
 
 Changes a field of an object.
@@ -153,6 +174,18 @@ Changes the current scene
 
 ```lua
 function ChangeScene(sceneIndex: number)
+```
+
+
+---
+
+# ClearSelectedObjectsOfMMButton
+
+Clears a main menu button's selected objects (selected objects are objects that appear when the button is pressed)
+
+
+```lua
+function ClearSelectedObjectsOfMMButton(mainMenuButton: string)
 ```
 
 
@@ -231,6 +264,19 @@ function CustomCloudDataExists()
 
 ---
 
+# CutsceneStep
+
+Creates an instance of the CutsceneStep class
+
+
+```lua
+function CutsceneStep()
+  -> CutsceneStep
+```
+
+
+---
+
 # DeleteCloudData
 
 Deletes your lua data from the steam cloud
@@ -274,6 +320,18 @@ Disables error messages (ONLY USE WHEN YOU ARE PUBLISHING A MOD AND WHEN YOU ARE
 
 ```lua
 function DisableErrors()
+```
+
+
+---
+
+# DisableSaving
+
+Disables saving any game data (doesn't apply to lua saves)
+
+
+```lua
+function DisableSaving()
 ```
 
 
@@ -347,6 +405,30 @@ Enables error messages
 ```lua
 function EnableErrors()
 ```
+
+---
+
+# EnableSaving
+
+Enables saving game data (doesn't apply to lua saves)
+
+
+```lua
+function EnableSaving()
+```
+
+
+---
+
+# EnterRoom
+
+Makes a combatant enter a room
+
+
+```lua
+function EnterRoom(combatant: string, roomName: string)
+```
+
 
 ---
 
@@ -465,6 +547,32 @@ function GetAutomatic(weapon: string)
 
 ---
 
+# GetChild
+
+Gets a child of a game object based on an index
+
+
+```lua
+function GetChild(objectName: string, index: number)
+  -> string
+```
+
+
+---
+
+# GetChildren
+
+Gets the children of a game object
+
+
+```lua
+function GetChildren(objectName: string)
+  -> string[]
+```
+
+
+---
+
 # GetCombatants
 
 Get all combatants in a scene. You can filter by the name of combatant (ex. Sanford), filter can be nil
@@ -473,6 +581,19 @@ Get all combatants in a scene. You can filter by the name of combatant (ex. Sanf
 ```lua
 function GetCombatants(filter?: string[])
   -> string[]
+```
+
+
+---
+
+# GetComponentField
+
+Gets the value of a field inside of a component
+
+
+```lua
+function GetComponentField(objectName: string, componentName: string, field: string)
+  -> any
 ```
 
 
@@ -789,6 +910,17 @@ function MakeLeader(combatant: string)
 
 ---
 
+# MarkComponentScript
+
+Marks a lua script as a component (part of a MadObj, can only be used in the OnCreate callback)
+
+
+```lua
+function MarkComponentScript()
+```
+
+---
+
 
 # MoveCombatant
 
@@ -898,6 +1030,18 @@ function Reload(combatant: string)
 
 ---
 
+# RegisterInteractiveCallback
+
+Registers a function that will be called when an interactive is interacted with
+
+
+```lua
+function RegisterInteractiveCallback(interactive: string, callback: function)
+```
+
+
+---
+
 # RemoveComponent
 
 Remove a component from a game object
@@ -919,6 +1063,38 @@ Removes a combatant from a squad
 function RemoveFromSquad(combatant: string)
 ```
 
+# RemoveSelectedObjectFromMMButton
+
+Removes a selected object from a main menu button (selected objects are objects that appear when the button is pressed)
+
+
+```lua
+function RemoveSelectedObjectFromMMButton(mainMenuButton: string, index: number)
+```
+
+---
+
+# RemoveSubMenuOfMMButton
+
+Removes the sub menu of a main menu button (can only be used on the main menu)
+
+
+```lua
+function RemoveSubMenuOfMMButton(mainMenuButton: string)
+```
+
+
+---
+
+# Rename
+
+Renames a game object
+
+
+```lua
+function Rename(objectName: string, newName: string)
+```
+
 
 ---
 
@@ -929,6 +1105,18 @@ Runs a function after a certain amount of time.
 
 ```lua
 function RunAfter(time: number, callback: function, parameters?: any[])
+```
+
+
+---
+
+# RunFunction
+
+Calls a function within another lua script
+
+
+```lua
+function RunFunction(luaScript: string, func: string, args: any[])
 ```
 
 
@@ -977,6 +1165,18 @@ Sets if a weapon is automatic
 
 ```lua
 function SetAutomatic(weapon: string, automatic: boolean)
+```
+
+
+---
+
+# SetComponentEnable
+
+Sets a component's enabled state
+
+
+```lua
+function SetComponentEnable(objectName: string, componentName: string, enable: boolean)
 ```
 
 
@@ -1164,6 +1364,17 @@ function StopAllRunAfters()
 
 ---
 
+# StopCurrentCutscene
+
+Stops the current cutscene running
+
+
+```lua
+function StopCurrentCutscene()
+```
+
+---
+
 # ToggleToggleable
 
 Toggles a toggleable object
@@ -1182,6 +1393,18 @@ Removes all audio from the internal AudioClips list
 
 ```lua
 function UnloadAllAudio()
+```
+
+---
+
+# UpdateWorldChangedRecord
+
+Changes the world changed record of your save file. BoolOp determines if it's removing or adding it). Returns true if successful
+
+
+```lua
+function UpdateWorldChangedRecord(thing: string, boolOp: BoolOps)
+  -> boolean
 ```
 
 ---
