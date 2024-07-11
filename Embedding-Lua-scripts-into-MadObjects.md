@@ -66,6 +66,8 @@ Example with the values filled out (Zed Survival Redux car):
 
 ![image](https://github.com/Twingamerdudes/Lua-For-MPN/assets/81382687/bbfea5f9-c283-4563-ad4e-6ebd569db1b7)
 
+**NOTE: MOD NAME IS REQUIRED TO BE FILLED OUT!!!!!!**
+
 ## Creating your lua script
 It's mostly the same as a normal script EXCEPT for one thing. In your OnCreate script, you must add this line to your code or else everything will break.
 
