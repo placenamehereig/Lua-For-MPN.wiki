@@ -484,3 +484,85 @@ WeaponCategories = {
 	None = 100
 }
 ```
+
+## ArmorSlots
+```lua
+ArmorSlots = {
+    Hat= 0,
+    Face= 1,
+    Mouth= 2,
+    Armor= 3,
+    Outfit= 4,
+    Back= 5,
+    Belt= 6,
+    Gloves= 7,
+    Boots= 8,
+    FullHead= 9,
+    Ear= 10,
+    Shoulders= 11,
+    Hair = 25,
+    Augment = 50,
+    NONE = 100
+}
+```
+
+## BoolOps
+```lua
+BoolOps = {
+    True = 0,
+    False = 1,
+    Toggle = 2
+}
+```
+
+## DisableControlsList
+```lua
+DisableControlsList = {
+	None = 0,
+	Actors = 1,
+	ActorsAndPlayer = 2
+}
+```
+
+## StepActionTypes
+```lua
+StepActionTypes = {
+    None = 0,
+    RagdollActor= 19,
+    DieActor= 20,
+    RemoveActor= 21,
+    DespawnMissionActor= 22,
+    ResetAiModules= 23,
+    TeleportToMark= 24,
+    SprintToMark= 25,
+    DestroyWeapons= 26,
+    RezActor= 27,
+    CamShake= 28,
+    ForceActorList= 29,
+    EndEmotes= 30,
+    FacePlayer= 31,
+    WalkToMark= 32,
+    EmoteIsMelee= 33,
+    NoSprint = 34
+}
+```
+
+## VoiceTypes
+```lua
+VoiceTypes = {
+	Angry= 0,
+    Attack= 1,
+    BigAttack= 2,
+    Cheer= 3,
+    Laugh= 4,
+    Grunt= 5,
+    Death= 6,
+    Pain= 7,
+    Affirmative= 8,
+    Dialogue= 9,
+    Gasp= 10,
+    Buy= 50,
+    Sell= 51,
+    Interact = 52
+}
+```
