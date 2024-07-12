@@ -41,6 +41,13 @@ Type: bool
 
 Usability: Can be used in `GetField()` and `ChangeField()`
 
+## Velocity
+The current velocity of an object
+
+Type: number[] (length is 3 to represent x, y, and z)
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
 ## Corpus
 The health of a combatant
 
@@ -63,11 +70,11 @@ Type: string
 Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
 
 Extra parameters for `ChangeField()` (not optional):
-int hand (left or right hand, 0/1)
-int slot (left or right slot, 0/1)
+* hand: number (left or right hand, 0/1)
+* slot: number (left or right slot, 0/1)
 
 Extra parameter for `GetField` (optional):
-int hand (left or right hand, 0/1)
+* hand: number (left or right hand, 0/1)
 
 ## Combatant
 The current character the combatant is
@@ -83,8 +90,8 @@ Type: string (name), number (value)
 
 Usability: Can be used in `GetField()` and `ChangeField()`. Combatant only field.
 
-Extra parameters for `ChangeField()`
-float value (the value of the attribute)
+Extra parameters for `ChangeField()`:
+* value: number (the value of the attribute)
 
 Ex. `ChangeField(player, "attribute", {"MoveSpeed", 5}))`
 Ex 2. `Notice(tostring(GetField(player, "attribute, {"MoveSpeed"})))`
@@ -130,3 +137,13 @@ All of the origins the combatant is a part of
 Type: string[]
 
 Usability: Can only be used in `GetField()`. Combatant only field.
+
+## Armor
+The armor the combatant is wearing
+
+Type: string
+
+Extra parameters:
+* slot: ArmorSlot
+
+Usability: Can be only used in `GetField()`
