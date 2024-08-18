@@ -173,7 +173,7 @@ Changes the current scene
 
 
 ```lua
-function ChangeScene(sceneIndex: number)
+function ChangeScene(sceneName: string)
 ```
 
 
