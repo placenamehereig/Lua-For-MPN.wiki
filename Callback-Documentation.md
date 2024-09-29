@@ -12,6 +12,17 @@ function OnCreate()
 end
 ```
 
+## On Component Create
+This is a special callback that triggers right when a component script is created
+
+Example:
+```lua
+local myVar
+function OnComponentCreate()
+   someRandomVar = args["Something"]
+end
+```
+
 ## On Destroy
 This is a special callback that triggers the moment a script is about to be destroyed (usually when the user disables it). Use this to run cleanup code if needed.
 
