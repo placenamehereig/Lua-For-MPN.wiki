@@ -68,3 +68,13 @@ for i,v in ipairs(scale) do
   Notice(v)
 end
 ```
+
+# args
+**CAN ONLY BE USED ON LUA SCRIPTS THAT ARE COMPONENTS (attached to a madobj)**
+
+The arguments passed into the LUAScript component on a MadObj
+Type: string[]
+
+```lua
+Notice(args["CoolThing"])
+```
