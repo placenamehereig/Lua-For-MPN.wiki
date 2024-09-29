@@ -34,19 +34,26 @@ Useful values
 * Obstacle (Used for pathfinding)
 * Terrian (Defines a piece of terrian)
 
+## Active
+The active (enabled) state of an object in the a scene
+
+Type: boolean
+
+Usability: Can be used in `GetField()` and `ChangeField()`
+
 ## UsesGravity
 Should the object use gravity
 
 Type: bool
 
-Usability: Can be used in `GetField()` and `ChangeField()`
+Usability: Can be used in `GetField()` and `ChangeField()`. Rigidbody only field.
 
 ## Velocity
 The current velocity of an object
 
 Type: number[] (length is 3 to represent x, y, and z)
 
-Usability: Can be used in `GetField()` and `ChangeField()`
+Usability: Can be used in `GetField()` and `ChangeField()`. Rigidbody only field.
 
 ## Corpus
 The health of a combatant
