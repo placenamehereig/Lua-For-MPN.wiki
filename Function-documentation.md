@@ -1,3 +1,13 @@
+# AddBehavior
+Adds a behavior to a combatant
+
+
+```lua
+function AddBehavior(combatant: string, behavior: BehaviorList)
+```
+
+---
+
 # AddButton
 
 Adds a button to a UI menu.
@@ -14,7 +24,7 @@ function AddButton(name: string, text: string, callback: function)
 Adds a component to a game object.
 
 ```lua
-function AddComponent(objName: string, componentName: string)
+function AddComponent(objectName: string, componentName: string)
 ```
 
 ---
@@ -50,6 +60,22 @@ Adds a cutscene to the scene
 function AddCutscene(name: string, actorSerials: string[], dialogAsNarration?: boolean, unskippable?: boolean)
   -> Cutscene
 ```
+
+---
+
+# AddHelpMenu
+
+Creates a press key popup at the bottom of the screen
+
+
+```lua
+function AddHelpMenu(name: string, descript: string, key: string, prompt?: string)
+```
+
+Example of what it looks like in-game:
+
+![HelpMenuExample](https://github.com/user-attachments/assets/71fd0e6a-df11-41da-815d-82628e27f890)
+
 
 ---
 
@@ -105,6 +131,17 @@ Announces something.
 
 ```lua
 function Announce(title: string, subtitle: string, type: AnnouncementTypes)
+```
+
+---
+
+# AssignSerial
+
+Assign an object a serial string.
+
+
+```lua
+function AssignSerial(objectName: string, serial: string)
 ```
 
 ---
@@ -521,6 +558,19 @@ function GetAllFilesFromDirectory(directory: string)
 
 ---
 
+# GetAllMdObjs
+
+Gets all Mad Objects in all mods enabled
+
+
+```lua
+function GetAllMadObjs()
+  -> string[]
+```
+
+
+---
+
 # GetAllWeaponStatcards
 
 Gets all names of weapons in the game
@@ -542,6 +592,19 @@ Gets if a weapon is automatic
 ```lua
 function GetAutomatic(weapon: string)
   -> boolean
+```
+
+
+---
+
+# GetBehaviors
+
+Gets all behaviors of a combatant
+
+
+```lua
+function GetBehaviors(combatant: string)
+  -> BehaviorList[]
 ```
 
 
@@ -627,7 +690,7 @@ function GetField(objectName: string, field: string, parameters?: any[])
 
 # GetImprints
 
-Gets the save file's total number of imprints
+Gets a save file's total number of imprints
 
 
 ```lua
@@ -715,65 +778,16 @@ function GetMouseButtonUp(mouseButton: MouseButtons)
 
 ---
 
-# GetRandomCharacter
 
-Gets a random character's name from the game
+# GetObjectsInSphere
 
-
-```lua
-function GetRandomCharacter()
-  -> string
-```
-
----
-
-# GetRandomWeapon
-
-Gets a random weapon's name from the game
+Gets all objects within a sphere's radius
 
 
 ```lua
-function GetRandomWeapon()
-  -> string
+function GetMouseButtonUp(position: number[] (interpreted as a Vector3), radius: number)
+  -> string[]
 ```
-
----
-
-# GetWeaponCategory
-
-Returns a weapons category
-
-
-```lua
-function GetWeaponCategory(weapon: string)
-  -> WeaponCategories
-```
-
----
-
-# GetROF
-
-Gets the rate of fire of a weapon.
-
-
-```lua
-function GetROF(weapon: string)
-  -> number
-```
-
-
----
-
-# GetReticlePosition
-
-Gets the position of the cursor (aiming reticle) in world space.
-
-
-```lua
-function GetReticlePosition()
-  -> number[]
-```
-
 
 ---
 
@@ -803,6 +817,58 @@ function GetPrimaryColorTints(combatant: string)
 
 ---
 
+
+# GetRandomCharacter
+
+Gets a random character's name from the game
+
+
+```lua
+function GetRandomCharacter()
+  -> string
+```
+
+---
+
+# GetRandomWeapon
+
+Gets a random weapon's name from the game
+
+
+```lua
+function GetRandomWeapon()
+  -> string
+```
+
+---
+
+# GetReticlePosition
+
+Gets the position of the cursor (aiming reticle) in world space.
+
+
+```lua
+function GetReticlePosition()
+  -> number[]
+```
+
+
+---
+
+
+# GetROF
+
+Gets the rate of fire of a weapon.
+
+
+```lua
+function GetROF(weapon: string)
+  -> number
+```
+
+
+---
+
 # GetSecondaryColorTints
 
 Gets the secondary tints of a statcard
@@ -824,6 +890,80 @@ Gets a squad's leader
 function GetSquadLeader(squad: string) 
   -> string
 ```
+
+---
+
+# GetWeaponCategory
+
+Returns a weapons category
+
+
+```lua
+function GetWeaponCategory(weapon: string)
+  -> WeaponCategories
+```
+
+---
+
+# GetWeaponDamageType
+
+Gets a weapon's damage type
+
+
+```lua
+function GetWeaponDamageType(weapon: string)
+  -> DamageType
+```
+
+---
+
+
+# GetWheelWorldPose
+
+Gets a wheel's world position (look, this was only made for the vehicle mod, it probably won't be useful to you)
+
+
+```lua
+function GetWheelWorldPose(objectName: string)
+  -> number[]
+```
+
+---
+
+# HasBehavior
+
+Checks if a combatant has a behavior
+
+
+```lua
+function HasBehavior(combatant: string, behavior: BehaviorList)
+  -> boolean
+```
+
+---
+
+# HasSerial
+
+Checks if an object has a certain serial
+
+
+```lua
+function HasSerial(objectName: string, serial: string)
+  -> boolean
+```
+
+---
+
+# IsCombatant
+
+Checks if an object is a combatant
+
+
+```lua
+function IsCombatant(objectName: string)
+  -> boolean
+```
+
 
 ---
 
@@ -1005,6 +1145,18 @@ function PlaySound(fileName: string, volume?: number)
 
 ---
 
+# PlaySoundFMOD
+
+Plays a sound via FMOD
+
+
+```lua
+function PlaySoundFMOD(name (what to reference it by): string, event: string, volume?: number)
+```
+
+
+---
+
 # ReadFile
 
 Reads a file at a path and returns the contents of it
@@ -1042,13 +1194,25 @@ function RegisterInteractiveCallback(interactive: string, callback: function)
 
 ---
 
+# RemoveBehavior
+
+Removes a behavior from a combatant
+
+
+```lua
+function RemoveComponent(combatant: string, behavior: BehaviorList)
+```
+
+
+---
+
 # RemoveComponent
 
 Remove a component from a game object
 
 
 ```lua
-function RemoveComponent(objName: string, componentName: string)
+function RemoveComponent(objectName: string, componentName: string)
 ```
 
 
@@ -1063,6 +1227,20 @@ Removes a combatant from a squad
 function RemoveFromSquad(combatant: string)
 ```
 
+---
+
+
+# RemoveHelpMenu
+
+Removes a press key popup from the screen
+
+
+```lua
+function RemoveHelpMenu(name: string)
+```
+
+---
+
 # RemoveSelectedObjectFromMMButton
 
 Removes a selected object from a main menu button (selected objects are objects that appear when the button is pressed)
@@ -1070,6 +1248,17 @@ Removes a selected object from a main menu button (selected objects are objects 
 
 ```lua
 function RemoveSelectedObjectFromMMButton(mainMenuButton: string, index: number)
+```
+
+---
+
+# RemoveSerial
+
+Removes a serial from an object
+
+
+```lua
+function RemoveSerial(objectName: string, serial: string)
 ```
 
 ---
@@ -1371,6 +1560,17 @@ Stops the current cutscene running
 
 ```lua
 function StopCurrentCutscene()
+```
+
+---
+
+# StopSoundFMOD
+
+Stops an FMOD sound
+
+
+```lua
+function StopSoundFMOD(name: string, stopMod: StopMode)
 ```
 
 ---
