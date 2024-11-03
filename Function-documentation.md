@@ -90,13 +90,13 @@ function AddList(name: string, list: string[], callback: function)
 
 ---
 
-# AddSelectedObjectToMMButton
+# AddMMButtonSelectObj
 
 Adds a selected object to a main menu button (selected objects are objects that appear when the button is pressed)
 
 
 ```lua
-function AddSelectedObjectToMMButton(mainMenuButton: string, object: string)
+function AddMMButtonSelectObj(mainMenuButton: string, object: string)
 ```
 
 ---
@@ -216,13 +216,13 @@ function ChangeScene(sceneName: string)
 
 ---
 
-# ClearSelectedObjectsOfMMButton
+# ClearMMButtonSelectObjs
 
 Clears a main menu button's selected objects (selected objects are objects that appear when the button is pressed)
 
 
 ```lua
-function ClearSelectedObjectsOfMMButton(mainMenuButton: string)
+function ClearMMButtonSelectObjs(mainMenuButton: string)
 ```
 
 
@@ -1241,13 +1241,13 @@ function RemoveHelpMenu(name: string)
 
 ---
 
-# RemoveSelectedObjectFromMMButton
+# RemoveMMButtonSelectObj
 
 Removes a selected object from a main menu button (selected objects are objects that appear when the button is pressed)
 
 
 ```lua
-function RemoveSelectedObjectFromMMButton(mainMenuButton: string, index: number)
+function RemoveMMButtonSelectObj(mainMenuButton: string, index: number)
 ```
 
 ---
