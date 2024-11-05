@@ -135,13 +135,13 @@ function Announce(title: string, subtitle: string, type: AnnouncementTypes)
 
 ---
 
-# AssignSerial
+# AddSerial
 
 Assign an object a serial string.
 
 
 ```lua
-function AssignSerial(objectName: string, serial: string)
+function AddSerial(objectName: string, serial: string)
 ```
 
 ---
@@ -944,11 +944,11 @@ function HasBehavior(combatant: string, behavior: BehaviorList)
 
 # HasSerial
 
-Checks if an object has a certain serial
+Checks if a serial exists at all
 
 
 ```lua
-function HasSerial(objectName: string, serial: string)
+function HasSerial(serial: string)
   -> boolean
 ```
 
